@@ -1,0 +1,37 @@
+# If you prefer the allow list template instead of the deny list, see community template:
+# https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
+#
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# ignore test coverage files
+**/coverage.out
+**/coverage.html
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories (remove the comment below to include it)
+# vendor/
+
+# env file
+.env
+
+# gosec
+gosec-report.sarif
+
+# code editor ignores
+.vscode
+.idea
+.DS_Store
+
+# hack tools binaries and generated configurations
+**/bin/
+gen/
